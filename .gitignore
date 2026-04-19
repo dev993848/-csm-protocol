@@ -1,0 +1,52 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Build artifacts
+/target/
+/build/
+/dist/
+/out/
+
+# Dependencies
+node_modules/
+vendor/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Testing
+/coverage/
+.nyc_output/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Draft documents (not ready for commit)
+_drafts/
+*.draft.md
+
+# Local configuration
+config.local.*
+
+# Cryptographic keys (NEVER COMMIT)
+*.pem
+*.key
+*.priv

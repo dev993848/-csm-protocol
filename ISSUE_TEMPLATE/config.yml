@@ -1,0 +1,18 @@
+blank_issues_enabled: false
+
+contact_links:
+  - name: 💬 Community Discussions
+    url: https://github.com/csmp/csmp/discussions
+    about: Please ask questions, share ideas, and discuss here before opening an issue.
+  
+  - name: 🔒 Security Vulnerability
+    url: mailto:security@csmp.org
+    about: DO NOT open a public issue. Email security@csmp.org for responsible disclosure.
+  
+  - name: 📖 Documentation
+    url: https://csmp.org/docs
+    about: Check the official documentation before reporting an issue.
+  
+  - name: 💬 Matrix Community
+    url: https://matrix.to/#/#csmp:matrix.org
+    about: Chat with the community and maintainers in real-time.

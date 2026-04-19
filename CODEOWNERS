@@ -1,0 +1,24 @@
+# Code owners for CSMP repository
+
+# Global owners
+* @alice @bob
+
+# Specification documents
+/spec/ @alice @carol @dave
+
+# Cryptographic components
+/crypto/ @bob @elena
+
+# Networking and DHT
+/network/ @frank @carol
+
+# RFCs require TSC review
+/docs/rfcs/ @alice @bob @dave @elena @frank
+
+# Governance and community docs
+/CODE_OF_CONDUCT.md @alice
+/CONTRIBUTING.md @alice
+/GOVERNANCE.md @alice @bob
+
+# GitHub workflows
+/.github/workflows/ @carol
